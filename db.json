@@ -1,0 +1,373 @@
+{
+  "resumes": [
+    {
+      "id": "bc45",
+      "personalData": {
+        "name": "Amarnath m",
+        "jobTitle": "full stack developer ",
+        "location": "kochi",
+        "email": "amar@gamil.com",
+        "phoneNumber": "8086727081",
+        "github": "amar@git",
+        "linkedIn": "amar@linkedin",
+        "portfolio": "portfolio.com"
+      },
+      "education": {
+        "course": "b.tech",
+        "college": "aae",
+        "university": "ktu",
+        "year": "",
+        "location": ""
+      },
+      "experience": {
+        "jobrole": "intern",
+        "company": "luminar",
+        "location": "kakkanad",
+        "duration": "6 months"
+      },
+      "skills": [
+        "react",
+        "mongodb",
+        "angular"
+      ],
+      "summary": "A full-stack developer is a versatile programmer proficient in both front-end and back-end web development."
+    },
+    {
+      "id": "2292",
+      "personalData": {
+        "name": "amarnath ",
+        "jobTitle": "developer",
+        "location": "kochi",
+        "email": "amar@gmail",
+        "phoneNumber": "8086727081",
+        "github": "amar@git",
+        "linkedIn": "amar@linkedin",
+        "portfolio": "portfolio.com"
+      },
+      "education": {
+        "course": "b,tch",
+        "college": "aae",
+        "university": "ktu",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "intren",
+        "company": "luminar",
+        "location": "kakknad",
+        "duration": "6months"
+      },
+      "skills": [
+        "ANGULAR",
+        "MONGODB",
+        "REACT"
+      ],
+      "summary": "best"
+    },
+    {
+      "id": "24af",
+      "personalData": {
+        "name": "amarnath m",
+        "jobTitle": "dev",
+        "location": "kochin",
+        "email": "amar@gamil",
+        "phoneNumber": "4567890",
+        "github": "dfghjkl",
+        "linkedIn": "wertyuio",
+        "portfolio": "kjhgfds"
+      },
+      "education": {
+        "course": "dfghj",
+        "college": "ghjkl;",
+        "university": "ghjkl;",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "defrf",
+        "company": "gbfdc ",
+        "location": "cv cv ",
+        "duration": "czsgfs"
+      },
+      "skills": [
+        "ANGULAR",
+        "MONGODB",
+        "NODE JS"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "2236",
+      "personalData": {
+        "name": "sdfghjkl",
+        "jobTitle": "ghjkl",
+        "location": "tyuiop",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "ANGULAR",
+        "MONGODB",
+        "REACT"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "f2a2",
+      "personalData": {
+        "name": "amarnath m",
+        "jobTitle": "developer",
+        "location": "",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "MONGODB",
+        "NODE JS"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "a86d",
+      "personalData": {
+        "name": "amarnath ",
+        "jobTitle": "dev",
+        "location": "jlj;'lk",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "MONGODB",
+        "NODE JS",
+        "ANGULAR"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "3c1a",
+      "personalData": {
+        "name": "Amarnath m",
+        "jobTitle": "dev",
+        "location": "sdfghjkl;",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "ANGULAR",
+        "MONGODB",
+        "NODE JS"
+      ],
+      "summary": ""
+    }
+  ],
+  "history": [
+    {
+      "id": "bf32",
+      "personalData": {
+        "name": "sdfghjkl",
+        "jobTitle": "ghjkl",
+        "location": "tyuiop",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "ANGULAR",
+        "MONGODB",
+        "REACT"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "dc40",
+      "personalData": {
+        "name": "",
+        "jobTitle": "",
+        "location": "",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    },
+    {
+      "id": "dd18",
+      "personalData": {
+        "name": "amarnath m",
+        "jobTitle": "developer",
+        "location": "",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "REACT",
+        "ANGULAR",
+        "MONGODB",
+        "NODE JS"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "9e5a",
+      "personalData": {
+        "name": "amarnath ",
+        "jobTitle": "dev",
+        "location": "jlj;'lk",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [
+        "MONGODB",
+        "NODE JS",
+        "ANGULAR"
+      ],
+      "summary": ""
+    },
+    {
+      "id": "34e0",
+      "personalData": {
+        "name": "",
+        "jobTitle": "",
+        "location": "",
+        "email": "",
+        "phoneNumber": "",
+        "github": "",
+        "linkedIn": "",
+        "portfolio": ""
+      },
+      "education": {
+        "course": "",
+        "college": "",
+        "university": "",
+        "year": ""
+      },
+      "experience": {
+        "jobrole": "",
+        "company": "",
+        "location": "",
+        "duration": ""
+      },
+      "skills": [],
+      "summary": ""
+    }
+  ]
+}
